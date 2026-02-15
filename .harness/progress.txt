@@ -1,0 +1,17 @@
+# Project Progress Log
+# Auto-maintained by harness. DO NOT manually edit unless necessary.
+#
+# Format per session:
+#   ## Session #N (TYPE) - YYYY-MM-DD HH:MM
+#   - Type: INIT | DEV | REVIEW
+#   - Feature: F<id> - <title> (DEV only)
+#   - Status: COMPLETED | PARTIAL | FAILED
+#   - Changes:
+#     - <bullet list>
+#   - Commits: <hash1>, <hash2>
+#   - Smoke Test: PASS | FAIL
+#   - E2E Test: PASS | PARTIAL | FAIL | N/A
+#   - Regressions: None | <description>
+#   - Next Priority: F<id> (<title>)
+#
+# --- Sessions below this line ---

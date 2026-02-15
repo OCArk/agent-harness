@@ -56,6 +56,7 @@ PROGRESS_EOF
 # --- session-history.json ---
 cat > .harness/session-history.json << 'HISTORY_EOF'
 {
+  "_schema_note": "Each session: {number, type (INIT|DEV|REVIEW), started_at (ISO), ended_at (ISO), feature_id (null for INIT/REVIEW), status (COMPLETED|PARTIAL|FAILED), commits[], smoke_pass (bool), e2e_pass (bool|null), regressions[]}",
   "sessions": []
 }
 HISTORY_EOF
@@ -94,7 +95,7 @@ import json, sys
 with open('$HARNESS_DIR/features.json') as f:
     data = json.load(f)
     count = len(data.get('features', []))
-    done = len([f for f in data['features'] if f['status'] == 'done'])
+    done = len([feat for feat in data['features'] if feat['status'] == 'done'])
     print(f'Features: {done}/{count} done')
 " || fail "features.json is invalid"
 

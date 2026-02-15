@@ -2,20 +2,6 @@
   "project": "PROJECT_NAME",
   "created_at": "YYYY-MM-DD",
   "version": "1.0",
-  "features": [
-    {
-      "id": "F001",
-      "category": "example",
-      "title": "Example feature — replace with real feature",
-      "description": "Detailed description of what this feature does and its acceptance criteria",
-      "priority": 1,
-      "dependencies": [],
-      "estimated_sessions": 1,
-      "status": "pending",
-      "passes_smoke": false,
-      "passes_e2e": false,
-      "completed_at": null,
-      "notes": ""
-    }
-  ]
+  "_schema_note": "Each feature: {id, category, title, description, priority, dependencies, estimated_sessions, status (pending|in_progress|done|blocked), passes_smoke, passes_e2e, completed_at, notes}",
+  "features": []
 }

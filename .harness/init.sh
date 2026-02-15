@@ -30,7 +30,7 @@ import json, sys
 with open('$HARNESS_DIR/features.json') as f:
     data = json.load(f)
     count = len(data.get('features', []))
-    done = len([f for f in data['features'] if f['status'] == 'done'])
+    done = len([feat for feat in data['features'] if feat['status'] == 'done'])
     print(f'Features: {done}/{count} done')
 " || fail "features.json is invalid"
 

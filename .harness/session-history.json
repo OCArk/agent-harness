@@ -1,3 +1,4 @@
 {
+  "_schema_note": "Each session: {number, type (INIT|DEV|REVIEW), started_at (ISO), ended_at (ISO), feature_id (null for INIT/REVIEW), status (COMPLETED|PARTIAL|FAILED), commits[], smoke_pass (bool), e2e_pass (bool|null), regressions[]}",
   "sessions": []
 }
